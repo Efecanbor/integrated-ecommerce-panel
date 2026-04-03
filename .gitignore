@@ -1,0 +1,10 @@
+# Veritabanı bağlantı bilgilerini gizle (Örnek db dosyanı yükleyebilirsin)
+config/db.php
+
+# Yüklenen test resimlerini gönderme
+uploads/*
+!uploads/.gitkeep
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
